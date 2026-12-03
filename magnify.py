@@ -520,6 +520,16 @@ def process_video(
 #  ROI optical-flow + FFT vibration analysis
 # ─────────────────────────────────────────────────────────────────────────────
 
+def _principal_motion(dxdy: np.ndarray) -> np.ndarray:
+    """Project per-frame mean flow (N x 2) onto its main axis of motion -> signed 1-D signal (px/frame).
+    Works for horizontal, vertical or diagonal vibration; the overall sign is arbitrary (does not affect the FFT)."""
+    if len(dxdy) < 2:
+        return dxdy[:, 0] if len(dxdy) else np.zeros(0)
+    centered = dxdy - dxdy.mean(axis=0)
+    _, _, vt = np.linalg.svd(centered, full_matrices=False)
+    return dxdy @ vt[0]
+
+
 def analyze_vibration(
     input_path: str,
     roi: tuple,
@@ -580,11 +590,12 @@ def analyze_vibration(
                 pyr_scale=0.5, levels=3, winsize=13,
                 iterations=3, poly_n=5, poly_sigma=1.2, flags=0,
             )
-            mag = np.sqrt(flow[..., 0] ** 2 + flow[..., 1] ** 2)
-            motion_signal.append(float(mag.mean()))
+            # Signed mean flow (dx, dy). Using the magnitude would rectify the
+            # oscillation and put the FFT peak at 2x the vibration frequency.
+            motion_signal.append((float(flow[..., 0].mean()), float(flow[..., 1].mean())))
         else:
             if p0 is None or len(p0) == 0:
-                motion_signal.append(0.0)
+                motion_signal.append((0.0, 0.0))
             else:
                 p1, st, _ = cv2.calcOpticalFlowPyrLK(
                     prev_gray, curr_gray, p0, None, **lk_params
@@ -592,11 +603,10 @@ def analyze_vibration(
                 good_new = p1[st == 1] if p1 is not None else np.array([])
                 good_old = p0[st == 1] if p1 is not None else np.array([])
                 if len(good_new) > 0:
-                    diff = good_new - good_old
-                    mag  = np.sqrt((diff ** 2).sum(axis=1))
-                    motion_signal.append(float(mag.mean()))
+                    dx, dy = (good_new - good_old).mean(axis=0)
+                    motion_signal.append((float(dx), float(dy)))
                 else:
-                    motion_signal.append(0.0)
+                    motion_signal.append((0.0, 0.0))
                 p0 = good_new.reshape(-1, 1, 2) if len(good_new) > 0 else p0
 
         prev_gray = curr_gray
@@ -606,7 +616,7 @@ def analyze_vibration(
 
     cap.release()
 
-    motion = np.array(motion_signal, dtype=float)
+    motion = _principal_motion(np.array(motion_signal, dtype=float).reshape(-1, 2))
     N      = len(motion)
     times  = np.arange(N) / fps
     motion_ac = motion - motion.mean()

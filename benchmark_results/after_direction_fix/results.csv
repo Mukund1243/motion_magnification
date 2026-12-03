@@ -1,0 +1,584 @@
+path,source,shutter,regime,tier,gt_quality,f_gt_hz,alpha,band,window_frames,fps,nyquist,frames_used,df_hz,transcoded,size,roi,fl_eff,fh_eff,fl_app_input,fh_app_input,gt_above_nyquist,expected_alias_hz,dropped_near_dc,targets_outside_band,chance_baseline,mag_app_peak_hz,mag_app_halved_hz,mag_signed_peak_hz,mag_signed_top3_hz,mag_signed_axis,mag_app_nearest_target,mag_app_err_hz,mag_app_err_pct,mag_app_match,mag_app_halved_nearest_target,mag_app_halved_err_hz,mag_app_halved_err_pct,mag_app_halved_match,mag_signed_nearest_target,mag_signed_err_hz,mag_signed_err_pct,mag_signed_match,mag_app_match_2x_artifact,mag_signed_top3_match,raw_app_peak_hz,raw_app_halved_hz,raw_signed_peak_hz,raw_signed_top3_hz,raw_signed_axis,raw_app_nearest_target,raw_app_err_hz,raw_app_err_pct,raw_app_match,raw_app_halved_nearest_target,raw_app_halved_err_hz,raw_app_halved_err_pct,raw_app_halved_match,raw_signed_nearest_target,raw_signed_err_hz,raw_signed_err_pct,raw_signed_match,raw_app_match_2x_artifact,raw_signed_top3_match,error,runtime_s,traceback
+real/global_shutter/below_nyquist/lado_roige_shaker/sine_20hz_100mV_1_s_x20_static_output.mp4,lado_roige_shaker,global,below,medium,known excitation,20,100,wide,,800.0,400.0,8213,0.0974,True,90x512,"(36, 0, 54, 419)",0.195,392.0,0.39,784.0,,20.000,,,0.003,19.971,9.985,19.971,19.971;60.010;100.049,y,20.0,-0.029,-0.15,True,20.0,-10.015,-50.07,False,20.0,-0.029,-0.15,True,False,True,19.971,9.985,19.971,19.971;40.039;21.042,y,20.0,-0.029,-0.15,True,20.0,-10.015,-50.07,False,20.0,-0.029,-0.15,True,False,True,,257.4,
+real/global_shutter/below_nyquist/lado_roige_shaker/sine_50hz_100mV_1_s_x20_static_output.mp4,lado_roige_shaker,global,below,medium,known excitation,50,100,wide,,800.0,400.0,8213,0.0974,True,90x512,"(36, 0, 54, 419)",0.195,392.0,0.39,784.0,,50.000,,,0.007,49.976,24.988,49.976,49.976;150.024;249.976,x,50.0,-0.024,-0.05,True,50.0,-25.012,-50.02,False,50.0,-0.024,-0.05,True,False,True,49.976,24.988,49.976,49.976;100.049;400.000,x,50.0,-0.024,-0.05,True,50.0,-25.012,-50.02,False,50.0,-0.024,-0.05,True,False,True,,255.1,
+real/global_shutter/below_nyquist/lado_roige_shaker/sine_70hz_100mV_1_s_x20_static_output.mp4,lado_roige_shaker,global,below,medium,known excitation,70,100,wide,,800.0,400.0,8213,0.0974,True,90x512,"(36, 0, 54, 419)",0.195,392.0,0.39,784.0,,70.000,,,0.01,28.738,14.369,28.738,28.738;28.446;70.044,y,70.0,-41.262,-58.95,False,70.0,-55.631,-79.47,False,70.0,-41.262,-58.95,False,False,True,28.738,14.369,28.738,28.738;28.446;30.492,y,70.0,-41.262,-58.95,False,70.0,-55.631,-79.47,False,70.0,-41.262,-58.95,False,False,False,,257.4,
+real/global_shutter/below_nyquist/printer_bed/printer_bed_view0_global_fps1000.avi,printer_bed,global,below,hard,measured,104.0;116.0;192.0,100,wide,,1000.0,500.0,2000,0.5003,False,384x384,"(57, 46, 268, 280)",1.001,490.0,2.001,980.0,,104.000;116.000;192.000,,,0.049,113.057,56.528,113.057,113.057;114.557;111.556,x,116.0,-2.943,-2.54,True,104.0,-47.472,-45.65,False,116.0,-2.943,-2.54,True,False,True,113.557,56.778,113.057,113.057;114.557;111.556,x,116.0,-2.443,-2.11,True,104.0,-47.222,-45.41,False,116.0,-2.943,-2.54,True,False,True,,273.0,
+real/global_shutter/below_nyquist/printer_bed/printer_bed_view0_global_fps250.avi,printer_bed,global,below,hard,derived,104.0;116.0;192.0,100,wide,,250.0,125.0,500,0.501,False,384x384,"(57, 46, 268, 280)",1.002,122.5,2.004,245.0,192.0,104.000;116.000;58.000,,,0.133,101.202,50.601,6.513,6.513;113.226;111.723,x,104.0,-2.798,-2.69,True,58.0,-7.399,-12.76,False,58.0,-51.487,-88.77,False,False,True,101.202,50.601,113.226,113.226;111.723;101.202,x,104.0,-2.798,-2.69,True,58.0,-7.399,-12.76,False,116.0,-2.774,-2.39,True,False,True,,48.3,
+real/global_shutter/below_nyquist/printer_bed/printer_bed_view1_global_fps1000.avi,printer_bed,global,below,hard,measured,104.0;116.0;192.0,100,wide,,1000.0,500.0,2000,0.5003,False,384x384,"(57, 46, 268, 280)",1.001,490.0,2.001,980.0,,104.000;116.000;192.000,,,0.049,103.552,51.776,103.552,103.552;105.053;102.051,x,104.0,-0.448,-0.43,True,104.0,-52.224,-50.22,False,104.0,-0.448,-0.43,True,False,True,103.552,51.776,103.552,103.552;102.051;105.053,x,104.0,-0.448,-0.43,True,104.0,-52.224,-50.22,False,104.0,-0.448,-0.43,True,False,True,,266.3,
+real/global_shutter/below_nyquist/printer_bed/printer_bed_view1_global_fps250.avi,printer_bed,global,below,hard,derived,104.0;116.0;192.0,100,wide,,250.0,125.0,500,0.501,False,384x384,"(57, 46, 268, 280)",1.002,122.5,2.004,245.0,192.0,104.000;116.000;58.000,,,0.133,102.705,51.353,105.711,105.711;102.705;101.202,x,104.0,-1.295,-1.24,True,58.0,-6.647,-11.46,False,104.0,1.711,1.65,True,False,True,102.705,51.353,102.705,102.705;105.711;101.202,x,104.0,-1.295,-1.24,True,58.0,-6.647,-11.46,False,104.0,-1.295,-1.24,True,False,True,,49.6,
+real/global_shutter/below_nyquist/vibrometry_rods/aluminum_22in_RodID5-L2200Sramp06-Nov-2014-20-13.cine,vibrometry_rods,global,below,medium,derived,7.19;45.08;126.23;247.35;408.9,100,wide,,2500.0,1250.0,18,147.0588,True,1024x40,"(20, 4, 993, 32)",0.114,1225.0,0.229,2450.0,,,7.19;45.08;126.23;247.35;408.9,,,441.176,220.588,441.176,441.176;1029.412,x,,,,False,,,,False,,,,False,True,False,147.059,73.529,147.059,147.059;1176.471;588.235,x,,,,False,,,,False,,,,False,False,False,,5390.2,
+real/global_shutter/below_nyquist/vibrometry_rods/brass_22in_RodID11-L2200Sramp06-Nov-2014-22-20.cine,vibrometry_rods,global,below,medium,derived,4.78;29.97;83.92;164.45;271.85,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/vibrometry_rods/brass_22in_RodID11-L2200S",6306.1," ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/vibrometry_rods/brass_22in_RodID11-L2200Sramp06-Nov-2014-22-20.cine']' returned non-zero exit status 1.
+"
+real/global_shutter/below_nyquist/vibrometry_rods/copper_22in_RodID9-L2200Sramp06-Nov-2014-22-51.cine,vibrometry_rods,global,below,medium,derived,5.13;32.15;90.02;176.39;291.59,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/vibrometry_rods/copper_22in_RodID9-L2200S",3603.3," ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/vibrometry_rods/copper_22in_RodID9-L2200Sramp06-Nov-2014-22-51.cine']' returned non-zero exit status 1.
+"
+real/global_shutter/below_nyquist/vibrometry_rods/steel_22in_RodID3-L2200Sramp06-Nov-2014-21-08.cine,vibrometry_rods,global,below,medium,derived,7.21;45.21;126.6;248.08;410.11,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/vibrometry_rods/steel_22in_RodID3-L2200Sr",4858.9,"  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/vibrometry_rods/steel_22in_RodID3-L2200Sramp06-Nov-2014-21-08.cine']' returned non-zero exit status 1.
+"
+real/global_shutter/below_nyquist/visualmic/Chips2-2200Hz-Mary_MIDI-input.avi,visualmic,global,below,hard,measured,164.9;195.9;261.8;293.8;330.3;391.8,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/visualmic/Chips2-2200Hz-Mary_MIDI-input.a",5253.9,"n"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/visualmic/Chips2-2200Hz-Mary_MIDI-input.avi']' returned non-zero exit status 1.
+"
+real/global_shutter/below_nyquist/visualmic/Plant-2200Hz-Mary_MIDI-input.avi,visualmic,global,below,hard,measured,164.9;195.9;261.8;293.8;330.3;391.8,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,OSError: [Errno 5] Input/output error: '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/visualmic/Plant-2200Hz-Mary_MIDI-input.wav',8712.9,"s/run_benchmark.py"", line 223, in run_clip
+    if (p[""key""] or """").startswith(""visualmic/"") and fps >= 2000 and wav.exists():
+                                                                     ~~~~~~~~~~^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_abc.py"", line 450, in exists
+    self.stat(follow_symlinks=follow_symlinks)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py"", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 5] Input/output error: '/Volumes/Expansion/motion magnification/real/global_shutter/below_nyquist/visualmic/Plant-2200Hz-Mary_MIDI-input.wav'
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/1_IMP_WO_Y_MVI_1977_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_vid",3741.3,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/1_IMP_WO_Y_MVI_1977_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/2_IMP_B10_Y_MVI_1978_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_vid",3177.6,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/2_IMP_B10_Y_MVI_1978_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/3_IMP_B10B20_Y_MVI_1980_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_vid",3151.8,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/3_IMP_B10B20_Y_MVI_1980_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/4_IMP_B10B20B30_Y_MVI_1981_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_vid",3811.5,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/4_IMP_B10B20B30_Y_MVI_1981_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/5_IMP_B11B21B20B30_Y_MVI_1985_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_vid",3030.7,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/5_IMP_B11B21B20B30_Y_MVI_1985_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/6_IMP_B10B11_Y_MVI_1979_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_vid",1989.8,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/C_Impulsive/B_camera_videos_Ydir/6_IMP_B10B11_Y_MVI_1979_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/13_RH_B10B11_1Y_MVI_2007_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",1297.9,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/13_RH_B10B11_1Y_MVI_2007_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/14_RH_B10B11_2Y_MVI_2008_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",952.0,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/14_RH_B10B11_2Y_MVI_2008_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/15_RH_B10B11_3Y_MVI_2009_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",606.0,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/15_RH_B10B11_3Y_MVI_2009_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/16_RH_B10B11_4Y_MVI_2010_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",260.1,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/16_RH_B10B11_4Y_MVI_2010_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/17_RH_B10B11_5Y_MVI_2012_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",0.2,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/17_RH_B10B11_5Y_MVI_2012_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/18_RH_B10B11_6Y_MVI_2013_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",0.2,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/18_RH_B10B11_6Y_MVI_2013_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/19_RH_WO_1Y_MVI_2014_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",0.2,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/19_RH_WO_1Y_MVI_2014_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/20_RH_WO_2Y_MVI_2015_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",0.2,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/20_RH_WO_2Y_MVI_2015_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/21_RH_WO_3Y_MVI_2016_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",0.2,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/21_RH_WO_3Y_MVI_2016_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/22_RH_WO_4Y_MVI_2017_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",0.1,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/22_RH_WO_4Y_MVI_2017_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/23_RH_WO_5Y_MVI_2019_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",0.1,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/23_RH_WO_5Y_MVI_2019_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/24_RH_WO_6Y_MVI_2020_MUTE.MOV,camelot,rolling,below,medium,measured,3.1;7.8;13.7;30.5,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera",0.1,"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/camelot/FOLDERS/D_Roving_hammer/B_camera_videos_Ydir/24_RH_WO_6Y_MVI_2020_MUTE.MOV']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/printer_bed/printer_bed_view0_rolling_fps250.avi,printer_bed,rolling,below,hard,derived,104.0;116.0;192.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/printer_bed/printer_bed_view0_rolling_fp",0.1,"r(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/printer_bed/printer_bed_view0_rolling_fps250.avi']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/printer_bed/printer_bed_view1_rolling_fps250.avi,printer_bed,rolling,below,hard,derived,104.0;116.0;192.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/printer_bed/printer_bed_view1_rolling_fp",0.1,"r(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/printer_bed/printer_bed_view1_rolling_fps250.avi']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/fir_niwot/niwot-a.mp4,tree_sway,rolling,below,easy,measured,0.71,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/fir_niwot/niwot-a.mp4']' retur",0.1,"""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/fir_niwot/niwot-a.mp4']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-a.MP4,tree_sway,rolling,below,easy,measured,0.23,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-a.MP4']' ",0.1,", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-a.MP4']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-b.MP4,tree_sway,rolling,below,easy,measured,0.25,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-b.MP4']' ",0.1,", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-b.MP4']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-c.MP4,tree_sway,rolling,below,easy,measured,0.24,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-c.MP4']' ",0.1,", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-c.MP4']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-d.MP4,tree_sway,rolling,below,easy,measured,0.24,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-d.MP4']' ",0.1,", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-d.MP4']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-e.MP4,tree_sway,rolling,below,easy,measured,0.24,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-e.MP4']' ",0.1,", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/oak_trout_lake/trout-e.MP4']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-a.MP4,tree_sway,rolling,below,easy,measured,0.29;0.37,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-a.MP4']'",0.1," ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-a.MP4']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-b.MP4,tree_sway,rolling,below,easy,measured,0.29;0.38,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-b.MP4']'",0.1," ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-b.MP4']' returned non-zero exit status 1.
+"
+real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-c.MP4,tree_sway,rolling,below,easy,measured,0.30;0.38,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-c.MP4']'",0.1," ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/real/rolling_shutter/below_nyquist/tree_sway/pines_manitou/manitou-c.MP4']' returned non-zero exit status 1.
+"
+synthetic/easy/global/below/easy_global_below_r0.2_fps120.avi,synthetic,global,below,easy,exact,12.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/global/below/easy_global_below_r0.2_fps120.avi']' returned n",0.2,"ts"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/global/below/easy_global_below_r0.2_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/easy/global/below/easy_global_below_r0.2_fps30.avi,synthetic,global,below,easy,exact,3.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/global/below/easy_global_below_r0.2_fps30.avi']' returned no",0.2,"ets"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/global/below/easy_global_below_r0.2_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/easy/global/below/easy_global_below_r0.8_fps120.avi,synthetic,global,below,easy,exact,48.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/global/below/easy_global_below_r0.8_fps120.avi']' returned n",0.1,"ts"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/global/below/easy_global_below_r0.8_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/easy/global/below/easy_global_below_r0.8_fps30.avi,synthetic,global,below,easy,exact,12.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/global/below/easy_global_below_r0.8_fps30.avi']' returned no",0.0,"ets"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/global/below/easy_global_below_r0.8_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/easy/rolling/below/easy_rolling_below_r0.2_fps120.avi,synthetic,rolling,below,easy,exact,12.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/rolling/below/easy_rolling_below_r0.2_fps120.avi']' returned",0.1,""", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/rolling/below/easy_rolling_below_r0.2_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/easy/rolling/below/easy_rolling_below_r0.2_fps30.avi,synthetic,rolling,below,easy,exact,3.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/rolling/below/easy_rolling_below_r0.2_fps30.avi']' returned ",0.1,"s"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/rolling/below/easy_rolling_below_r0.2_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/easy/rolling/below/easy_rolling_below_r0.8_fps120.avi,synthetic,rolling,below,easy,exact,48.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/rolling/below/easy_rolling_below_r0.8_fps120.avi']' returned",0.1,""", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/rolling/below/easy_rolling_below_r0.8_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/easy/rolling/below/easy_rolling_below_r0.8_fps30.avi,synthetic,rolling,below,easy,exact,12.0,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/rolling/below/easy_rolling_below_r0.8_fps30.avi']' returned ",0.1,"s"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/easy/rolling/below/easy_rolling_below_r0.8_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/global/below/hard_global_below_r0.2_fps120.avi,synthetic,global,below,hard,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.2_fps120.avi']' returned n",0.1,"ts"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.2_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/global/below/hard_global_below_r0.2_fps120_h264.mp4,synthetic,global,below,hard,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.2_fps120_h264.mp4']' retur",0.0,"""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.2_fps120_h264.mp4']' returned non-zero exit status 1.
+"
+synthetic/hard/global/below/hard_global_below_r0.2_fps30.avi,synthetic,global,below,hard,exact,3.0;1.65,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.2_fps30.avi']' returned no",0.1,"ets"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.2_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/global/below/hard_global_below_r0.2_fps30_h264.mp4,synthetic,global,below,hard,exact,3.0;1.65,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.2_fps30_h264.mp4']' return",0.0," ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.2_fps30_h264.mp4']' returned non-zero exit status 1.
+"
+synthetic/hard/global/below/hard_global_below_r0.8_fps120.avi,synthetic,global,below,hard,exact,48.0;26.4,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.8_fps120.avi']' returned n",0.1,"ts"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.8_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/global/below/hard_global_below_r0.8_fps120_h264.mp4,synthetic,global,below,hard,exact,48.0;26.4,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.8_fps120_h264.mp4']' retur",0.1,"""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.8_fps120_h264.mp4']' returned non-zero exit status 1.
+"
+synthetic/hard/global/below/hard_global_below_r0.8_fps30.avi,synthetic,global,below,hard,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.8_fps30.avi']' returned no",0.0,"ets"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.8_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/global/below/hard_global_below_r0.8_fps30_h264.mp4,synthetic,global,below,hard,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.8_fps30_h264.mp4']' return",0.0," ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/global/below/hard_global_below_r0.8_fps30_h264.mp4']' returned non-zero exit status 1.
+"
+synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps120.avi,synthetic,rolling,below,hard,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps120.avi']' returned",0.0,""", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps120_h264.mp4,synthetic,rolling,below,hard,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps120_h264.mp4']' ret",0.1,"of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps120_h264.mp4']' returned non-zero exit status 1.
+"
+synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps30.avi,synthetic,rolling,below,hard,exact,3.0;1.65,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps30.avi']' returned ",0.1,"s"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps30_h264.mp4,synthetic,rolling,below,hard,exact,3.0;1.65,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps30_h264.mp4']' retu",0.0,"-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.2_fps30_h264.mp4']' returned non-zero exit status 1.
+"
+synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps120.avi,synthetic,rolling,below,hard,exact,48.0;26.4,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps120.avi']' returned",0.0,""", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps120_h264.mp4,synthetic,rolling,below,hard,exact,48.0;26.4,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps120_h264.mp4']' ret",0.1,"of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps120_h264.mp4']' returned non-zero exit status 1.
+"
+synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps30.avi,synthetic,rolling,below,hard,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps30.avi']' returned ",0.1,"s"", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps30_h264.mp4,synthetic,rolling,below,hard,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps30_h264.mp4']' retu",0.0,"-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/hard/rolling/below/hard_rolling_below_r0.8_fps30_h264.mp4']' returned non-zero exit status 1.
+"
+synthetic/medium/global/below/medium_global_below_r0.2_fps120.avi,synthetic,global,below,medium,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/global/below/medium_global_below_r0.2_fps120.avi']' return",0.0," ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/global/below/medium_global_below_r0.2_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/medium/global/below/medium_global_below_r0.2_fps30.avi,synthetic,global,below,medium,exact,3.0;1.65,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/global/below/medium_global_below_r0.2_fps30.avi']' returne",0.0,", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/global/below/medium_global_below_r0.2_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/medium/global/below/medium_global_below_r0.8_fps120.avi,synthetic,global,below,medium,exact,48.0;26.4,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/global/below/medium_global_below_r0.8_fps120.avi']' return",0.0," ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/global/below/medium_global_below_r0.8_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/medium/global/below/medium_global_below_r0.8_fps30.avi,synthetic,global,below,medium,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/global/below/medium_global_below_r0.8_fps30.avi']' returne",0.1,", ""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/global/below/medium_global_below_r0.8_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/medium/rolling/below/medium_rolling_below_r0.2_fps120.avi,synthetic,rolling,below,medium,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/rolling/below/medium_rolling_below_r0.2_fps120.avi']' retu",0.0,"-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/rolling/below/medium_rolling_below_r0.2_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/medium/rolling/below/medium_rolling_below_r0.2_fps30.avi,synthetic,rolling,below,medium,exact,3.0;1.65,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/rolling/below/medium_rolling_below_r0.2_fps30.avi']' retur",0.0,"""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/rolling/below/medium_rolling_below_r0.2_fps30.avi']' returned non-zero exit status 1.
+"
+synthetic/medium/rolling/below/medium_rolling_below_r0.8_fps120.avi,synthetic,rolling,below,medium,exact,48.0;26.4,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/rolling/below/medium_rolling_below_r0.8_fps120.avi']' retu",0.0,"-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/rolling/below/medium_rolling_below_r0.8_fps120.avi']' returned non-zero exit status 1.
+"
+synthetic/medium/rolling/below/medium_rolling_below_r0.8_fps30.avi,synthetic,rolling,below,medium,exact,12.0;6.6,100,wide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/rolling/below/medium_rolling_below_r0.8_fps30.avi']' retur",0.1,"""-of"", ""json"", str(path)],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        capture_output=True, text=True, check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py"", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', '/Volumes/Expansion/motion magnification/synthetic/medium/rolling/below/medium_rolling_below_r0.8_fps30.avi']' returned non-zero exit status 1.
+"
